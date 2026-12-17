@@ -196,6 +196,7 @@ footer{font: .8rem/1.5 var(--mono)}
 @keyframes policy-first{0%{opacity:1}22.2222%{opacity:0}}
 @keyframes policy-second{0%{opacity:0}22.2222%{opacity:1}44.4444%{opacity:0}}
 }
+.hero-positioning{margin-bottom:.85rem}
 </style>
 </head>
 <body id="top">
@@ -207,14 +208,15 @@ footer{font: .8rem/1.5 var(--mono)}
 <main id="main" data-od-id="main" class="wrap">
 <section class="hero" data-od-id="hero" aria-labelledby="intro">
 <div>
-<p class="eyebrow">Security Engineering · Security Operations</p>
+<p class="eyebrow">Security Engineering · DevSecOps · AI Security</p>
 <h1 id="intro" data-od-id="intro">Yen-Chu Chen</h1>
+<p class="lede hero-positioning">I build security automation that measurably reduces risk.</p>
 <ul class="lede intro-highlights">
 <li><strong>Carnegie Mellon University</strong> · Master of Information Systems Management</li>
 <li><strong>2 years in IT and cybersecurity</strong> across Calamos Investments, EY, and Goldman Sachs</li>
 <li><strong>Key skills</strong> · Security operations, vulnerability management, GRC engineering (policy as code), and cloud &amp; CI/CD security</li>
 </ul>
-<div class="actions"><a class="button primary" data-od-id="explore-projects" href="#projects">Explore projects <span class="arrow" aria-hidden="true">↓</span></a><a class="button" href="https://github.com/teddy0-0y">GitHub ↗</a></div>
+<div class="actions"><a class="button primary" data-od-id="explore-projects" href="#projects">Explore projects <span class="arrow" aria-hidden="true">↓</span></a><a class="button" href="Yen-Chu-Chen-Resume-202612.pdf" download>Download Resume ↓</a><a class="button" href="https://github.com/teddy0-0y">GitHub ↗</a></div>
 </div>
 <aside class="bezel impact" data-od-id="security-impact"><div class="core">
 <p class="meta">Calamos Investments · Goldman Sachs</p>
@@ -243,9 +245,19 @@ footer{font: .8rem/1.5 var(--mono)}
 <p class="meta project-domain">GRC engineering · Policy as code</p>
 <p>Built a policy-as-code gate that checks AI system manifests and AWS Terraform plans against rules mapped to <a href="https://www.iso.org/standard/27090">ISO/IEC 27090:2026</a> guidance.</p>
 <div class="stack">OPA · Rego · Conftest · GitHub Actions</div>
-<details><summary>Read the case study</summary><p>The two modules check 51 AI system controls and 21 infrastructure controls. Findings link back to the relevant guidance. The browser demo runs the same policy engine via WebAssembly.</p></details>
+<details><summary>Read the case study</summary><p>A reusable GitHub Action checks 51 AI system controls and 21 infrastructure controls. The CI suite runs 136 unit tests at 97% coverage. Findings link back to the relevant guidance. The browser demo runs the same policy engine via WebAssembly.</p></details>
 <div class="actions"><a href="#policy-demo">View the walkthrough ↓</a><a href="https://teddy0-0y.github.io/iso27090-pac/">Try the live checker ↗</a><a href="https://github.com/teddy0-0y/iso27090-pac">View on GitHub ↗</a></div>
 </div></article>
+<article class="card bezel" data-od-id="project-mcp-security" data-category="engineering">
+<div class="core">
+<div class="project-context"><span class="project-origin origin-academic">Academic project</span><span class="project-org"><span aria-hidden="true">📍</span> CMU</span></div>
+<h3>Securing AI Agents · MCP Data Access Controls</h3>
+<p class="meta project-domain">AI security · Least-privilege access</p>
+<p>In a controlled CMU lab, a simulated compromised agent could read all synthetic customer records even in MCP read-only mode. Role-based access control (RBAC) and row-level security (RLS) reduced unauthorized record exposure to zero in the tested scenario.</p>
+<details><summary>Read the case study</summary><p>I evaluated six database configurations and four MCP server configurations to compare which records the agent could access. The test showed that read-only permissions constrain writes and that RBAC and RLS are needed to enforce the intended read boundaries.</p></details>
+<div class="stack">Model Context Protocol · RBAC · Row-level security</div>
+</div>
+</article>
 <article class="card bezel" data-od-id="project-sec-filings" data-category="data scripting"><div class="core">
 <div class="project-context"><span class="project-origin origin-academic">Academic capstone</span><span class="project-org"><span aria-hidden="true">📍</span> CMU · City of Philadelphia</span></div><h3>SEC Filings Evidence Viewer</h3>
 <p class="meta project-domain">AI Agent Pipeline · Data Engineering</p>
